@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 
 const cache = {}
-const BASE_URL = import.meta.env.VITE_DATA_BASE_URL || '/data'
+const BASE_URL = import.meta.env.VITE_DATA_BASE_URL || `${import.meta.env.BASE_URL}data`
 
 function useData(nombre) {
   const [data, setData] = useState(cache[nombre] || null)

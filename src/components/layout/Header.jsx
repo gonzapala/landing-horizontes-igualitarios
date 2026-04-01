@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import useData from '../../hooks/useData'
+import { assetUrl } from '../../utils/helpers'
 
 function Header() {
   const { data: site } = useData('site')
@@ -20,12 +21,12 @@ function Header() {
           {site?.logo ? (
             <>
               <img
-                src={site.logo}
+                src={assetUrl(site.logo)}
                 alt={site.nombre || 'Horizontes Igualitarios'}
                 className="h-8 hidden md:block"
               />
               <img
-                src={site.isotipo || site.logo_cuadrado || site.logo}
+                src={assetUrl(site.isotipo || site.logo_cuadrado || site.logo)}
                 alt={site.nombre || 'Horizontes Igualitarios'}
                 className="h-8 w-8 object-contain md:hidden"
               />

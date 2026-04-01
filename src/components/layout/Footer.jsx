@@ -1,4 +1,5 @@
 import useData from '../../hooks/useData'
+import { assetUrl } from '../../utils/helpers'
 
 function Footer() {
   const { data: site } = useData('site')
@@ -22,7 +23,7 @@ function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-8 mb-8 border-b border-white/10">
           <div>
             {site?.logo_blanco ? (
-              <img src={site.logo_blanco} alt={site.nombre} className="h-8 mb-2" />
+              <img src={assetUrl(site.logo_blanco)} alt={site.nombre} className="h-8 mb-2" />
             ) : (
               <p className="text-white font-semibold text-base">
                 {site?.nombre || 'Horizontes Igualitarios'}
