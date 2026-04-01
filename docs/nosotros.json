@@ -1,0 +1,39 @@
+{
+  "historia": "",
+  "mision": "",
+  "vision": "",
+  "valores": [
+    {
+      "id": "igualdad",
+      "titulo": "Igualdad",
+      "descripcion": "Promovemos el acceso equitativo al desarrollo social para todas las personas de nuestra comunidad.",
+      "icono": "balance"
+    },
+    {
+      "id": "solidaridad",
+      "titulo": "Solidaridad",
+      "descripcion": "Acompañamos y apoyamos a quienes más lo necesitan, construyendo redes de ayuda comunitaria.",
+      "icono": "hands"
+    },
+    {
+      "id": "educacion",
+      "titulo": "Educación",
+      "descripcion": "Creemos en la formación y el crecimiento personal como motor de transformación social.",
+      "icono": "book"
+    },
+    {
+      "id": "integracion",
+      "titulo": "Integración",
+      "descripcion": "Articulamos las dimensiones social, educativa y deportiva para un desarrollo humano integral.",
+      "icono": "community"
+    }
+  ],
+  "equipo": [
+    {
+      "nombre": "",
+      "rol": "",
+      "foto": "/assets/equipo/placeholder.jpg",
+      "bio": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "nombre": "Horizontes Igualitarios",
+  "nombre_completo": "Asociación Civil Horizontes Igualitarios",
+  "subtitulo": "Social, Educativo y Deportivo",
+  "tagline": "Construyendo horizontes de igualdad, uno a la vez",
+  "descripcion_corta": "Trabajamos por la igualdad de oportunidades en Santiago del Estero a través de programas sociales, educativos y deportivos.",
+  "logo": "/assets/logos/logo_horizontal.png",
+  "logo_blanco": "/assets/logos/logo_horizontal_blanco.png",
+  "logo_cuadrado": "/assets/logos/logo_4096x4096.png",
+  "isotipo": "/assets/logos/isotipo.png",
+  "colores": {
+    "verde_oscuro": "#0E5E33",
+    "verde_medio": "#408F59",
+    "blanco": "#FFFFFF",
+    "fondo_claro": "#F5F5EE"
+  },
+  "tipografia": {
+    "display": "Fraunces",
+    "cuerpo": "DM Sans",
+    "notas": "Fraunces para títulos impactantes, DM Sans para legibilidad en cuerpo"
+  },
+  "seo": {
+    "title": "Horizontes Igualitarios | Asociación Civil",
+    "description": "Asociación Civil Horizontes Igualitarios - Social, Educativo y Deportivo. Trabajamos por la igualdad de oportunidades en Santiago del Estero.",
+    "keywords": "ONG, Santiago del Estero, social, educativo, deportivo, igualdad, asociación civil"
+  }
+}

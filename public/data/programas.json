@@ -1,0 +1,35 @@
+[
+  {
+    "id": "social",
+    "titulo": "Área Social",
+    "descripcion_corta": "",
+    "descripcion_larga": "",
+    "imagen": "/assets/programas/social.jpg",
+    "icono": "community",
+    "color_acento": "#0E5E33",
+    "activo": true,
+    "destacado": true
+  },
+  {
+    "id": "educativo",
+    "titulo": "Área Educativa",
+    "descripcion_corta": "",
+    "descripcion_larga": "",
+    "imagen": "/assets/programas/educativo.jpg",
+    "icono": "book",
+    "color_acento": "#408F59",
+    "activo": true,
+    "destacado": true
+  },
+  {
+    "id": "deportivo",
+    "titulo": "Área Deportiva",
+    "descripcion_corta": "",
+    "descripcion_larga": "",
+    "imagen": "/assets/programas/deportivo.jpg",
+    "icono": "sport",
+    "color_acento": "#0E5E33",
+    "activo": true,
+    "destacado": true
+  }
+]

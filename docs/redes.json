@@ -1,0 +1,19 @@
+{
+  "instagram": {
+    "activo": false,
+    "username": "",
+    "url": "",
+    "embed_tipo": "behold",
+    "behold_feed_id": "",
+    "mostrar_en_home": true,
+    "cantidad_posts": 6
+  },
+  "facebook": {
+    "activo": false,
+    "page_url": "",
+    "page_id": "",
+    "mostrar_page_plugin": true,
+    "mostrar_en_home": true
+  },
+  "notas": "Para activar Instagram embed usar https://behold.so (plan gratuito disponible). Para Facebook usar el Page Plugin oficial de Meta."
+}

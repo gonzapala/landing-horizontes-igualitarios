@@ -1,0 +1,24 @@
+{
+  "estadisticas": [
+    {
+      "numero": "0",
+      "label": "Familias acompañadas",
+      "icono": "family"
+    },
+    {
+      "numero": "0",
+      "label": "Años de trayectoria",
+      "icono": "calendar"
+    },
+    {
+      "numero": "0",
+      "label": "Voluntarios activos",
+      "icono": "people"
+    },
+    {
+      "numero": "0",
+      "label": "Actividades realizadas",
+      "icono": "check"
+    }
+  ]
+}

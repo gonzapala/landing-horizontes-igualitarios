@@ -1,0 +1,23 @@
+{
+  "activo": false,
+  "texto_cta": "Sumá tu aporte y ayudanos a seguir construyendo horizontes",
+  "opciones": [
+    { "monto": 500, "label": "Colaboración mínima" },
+    { "monto": 1000, "label": "Apoyo mensual" },
+    { "monto": 2500, "label": "Contribución especial" }
+  ],
+  "metodos": {
+    "mercadopago": {
+      "activo": false,
+      "url": "",
+      "label": "Donar por Mercado Pago"
+    },
+    "transferencia": {
+      "activo": false,
+      "cbu": "",
+      "alias": "",
+      "titular": "Asociación Civil Horizontes Igualitarios",
+      "cuit": ""
+    }
+  }
+}

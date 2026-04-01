@@ -1,0 +1,383 @@
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;600&display=swap');
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{
+    --verde:#0E5E33;
+    --verde-medio:#408F59;
+    --verde-claro:#e8f5ee;
+    --crema:#F5F5EE;
+    --blanco:#FFFFFF;
+    --text-dark:#1a2e1f;
+    --text-mid:#4a6652;
+    --text-light:#7a9985;
+    --ff-display:'Fraunces',serif;
+    --ff-body:'DM Sans',sans-serif;
+  }
+  body{font-family:var(--ff-body);background:var(--crema);color:var(--text-dark);}
+
+  /* NAV */
+  nav{background:var(--blanco);border-bottom:1px solid rgba(14,94,51,0.12);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:64px;position:sticky;top:0;z-index:100;}
+  .nav-logo{display:flex;align-items:center;gap:10px;}
+  .nav-logo-circle{width:36px;height:36px;background:var(--verde);border-radius:50%;display:flex;align-items:center;justify-content:center;}
+  .nav-logo-circle svg{width:20px;height:20px;fill:white;}
+  .nav-brand{font-family:var(--ff-body);font-weight:600;font-size:14px;color:var(--verde);line-height:1.2;}
+  .nav-brand span{display:block;font-weight:400;font-size:11px;color:var(--text-light);text-transform:uppercase;letter-spacing:.08em;}
+  .nav-links{display:flex;gap:2rem;list-style:none;}
+  .nav-links a{font-size:13px;color:var(--text-mid);text-decoration:none;font-weight:500;transition:color .2s;}
+  .nav-links a:hover{color:var(--verde);}
+  .nav-cta{background:var(--verde);color:white;padding:7px 16px;border-radius:6px;font-size:13px;font-weight:500;text-decoration:none;transition:background .2s;}
+  .nav-cta:hover{background:#0a4a28;}
+
+  /* HERO */
+  .hero{background:var(--verde);padding:5rem 2rem 4rem;position:relative;overflow:hidden;}
+  .hero::before{content:'';position:absolute;right:-80px;top:-80px;width:400px;height:400px;border-radius:50%;border:60px solid rgba(255,255,255,0.05);}
+  .hero::after{content:'';position:absolute;right:60px;bottom:-120px;width:280px;height:280px;border-radius:50%;border:40px solid rgba(255,255,255,0.05);}
+  .hero-inner{max-width:900px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;}
+  .hero-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.85);padding:5px 12px;border-radius:20px;font-size:12px;font-weight:500;margin-bottom:1.25rem;letter-spacing:.05em;text-transform:uppercase;}
+  .hero h1{font-family:var(--ff-display);font-size:3rem;color:white;line-height:1.1;font-weight:700;margin-bottom:1rem;}
+  .hero h1 em{font-style:italic;color:rgba(255,255,255,0.75);}
+  .hero-desc{font-size:15px;color:rgba(255,255,255,0.8);line-height:1.7;margin-bottom:2rem;}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;}
+  .btn-primary{background:white;color:var(--verde);padding:12px 24px;border-radius:8px;font-weight:600;font-size:14px;text-decoration:none;transition:all .2s;}
+  .btn-primary:hover{background:var(--crema);}
+  .btn-outline{border:1.5px solid rgba(255,255,255,0.4);color:white;padding:12px 24px;border-radius:8px;font-weight:500;font-size:14px;text-decoration:none;transition:all .2s;}
+  .btn-outline:hover{background:rgba(255,255,255,0.1);}
+  .hero-visual{background:rgba(255,255,255,0.1);border-radius:16px;border:1px solid rgba(255,255,255,0.2);padding:2rem;display:flex;flex-direction:column;gap:1rem;}
+  .hero-stat{display:flex;align-items:center;gap:12px;}
+  .hero-stat-icon{width:40px;height:40px;background:rgba(255,255,255,0.15);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;}
+  .hero-stat-text strong{display:block;font-size:22px;font-weight:700;color:white;font-family:var(--ff-display);}
+  .hero-stat-text span{font-size:12px;color:rgba(255,255,255,0.7);}
+  .hero-divider{height:1px;background:rgba(255,255,255,0.15);}
+
+  /* SECTION COMMONS */
+  section{padding:4rem 2rem;}
+  .section-inner{max-width:900px;margin:0 auto;}
+  .section-label{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--verde-medio);margin-bottom:.5rem;}
+  .section-title{font-family:var(--ff-display);font-size:2.2rem;color:var(--text-dark);line-height:1.2;margin-bottom:1rem;}
+  .section-desc{font-size:15px;color:var(--text-mid);line-height:1.7;max-width:560px;}
+
+  /* NOSOTROS */
+  .nosotros{background:white;}
+  .nosotros-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;margin-top:2.5rem;}
+  .nosotros-text p{font-size:15px;color:var(--text-mid);line-height:1.8;margin-bottom:1rem;}
+  .nosotros-cards{display:flex;flex-direction:column;gap:1rem;}
+  .mision-card{background:var(--verde-claro);border-radius:12px;padding:1.25rem 1.5rem;border-left:4px solid var(--verde);}
+  .mision-card h4{font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--verde);margin-bottom:.4rem;}
+  .mision-card p{font-size:14px;color:var(--text-mid);line-height:1.6;font-style:italic;}
+
+  /* VALORES */
+  .valores{background:var(--crema);}
+  .valores-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.5rem;}
+  .valor-card{background:white;border-radius:12px;padding:1.5rem;border:1px solid rgba(14,94,51,0.1);transition:all .2s;}
+  .valor-card:hover{border-color:var(--verde-medio);transform:translateY(-2px);}
+  .valor-icon{width:44px;height:44px;background:var(--verde-claro);border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:1rem;font-size:20px;}
+  .valor-card h3{font-size:15px;font-weight:600;color:var(--text-dark);margin-bottom:.5rem;}
+  .valor-card p{font-size:13px;color:var(--text-mid);line-height:1.6;}
+
+  /* PROGRAMAS */
+  .programas{background:white;}
+  .programas-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:2.5rem;}
+  .programa-card{border-radius:14px;overflow:hidden;border:1px solid rgba(14,94,51,0.1);transition:all .2s;}
+  .programa-card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(14,94,51,0.1);}
+  .programa-top{background:var(--verde);padding:1.5rem;position:relative;}
+  .programa-top.light{background:var(--verde-medio);}
+  .programa-top.lighter{background:var(--verde-claro);}
+  .programa-number{font-family:var(--ff-display);font-size:3rem;font-weight:700;color:rgba(255,255,255,0.15);line-height:1;position:absolute;top:.75rem;right:1rem;}
+  .programa-top.lighter .programa-number{color:rgba(14,94,51,0.1);}
+  .programa-icon{font-size:28px;margin-bottom:.75rem;}
+  .programa-top h3{font-size:16px;font-weight:600;color:white;}
+  .programa-top.lighter h3{color:var(--verde);}
+  .programa-body{padding:1.25rem;}
+  .programa-body p{font-size:13px;color:var(--text-mid);line-height:1.6;margin-bottom:1rem;}
+  .programa-tag{display:inline-block;background:var(--verde-claro);color:var(--verde);font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;}
+
+  /* IMPACTO */
+  .impacto{background:var(--verde);padding:4rem 2rem;}
+  .impacto-inner{max-width:900px;margin:0 auto;text-align:center;}
+  .impacto-inner .section-label{color:rgba(255,255,255,0.6);}
+  .impacto-inner .section-title{color:white;}
+  .impacto-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:2.5rem;}
+  .impacto-item{background:rgba(255,255,255,0.1);border-radius:12px;padding:1.5rem;border:1px solid rgba(255,255,255,0.15);}
+  .impacto-number{font-family:var(--ff-display);font-size:2.5rem;font-weight:700;color:white;line-height:1;}
+  .impacto-number span{font-size:1.5rem;}
+  .impacto-label{font-size:13px;color:rgba(255,255,255,0.7);margin-top:.5rem;line-height:1.4;}
+
+  /* CONTACTO */
+  .contacto{background:var(--crema);}
+  .contacto-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-top:2.5rem;}
+  .contacto-info{display:flex;flex-direction:column;gap:1rem;}
+  .contacto-item{display:flex;align-items:center;gap:12px;padding:1rem 1.25rem;background:white;border-radius:10px;border:1px solid rgba(14,94,51,0.1);}
+  .contacto-item-icon{width:36px;height:36px;background:var(--verde-claro);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;}
+  .contacto-item-text{font-size:13px;}
+  .contacto-item-text strong{display:block;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--text-light);margin-bottom:2px;}
+  .contacto-form{background:white;border-radius:14px;padding:2rem;border:1px solid rgba(14,94,51,0.1);}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;}
+  .form-group{display:flex;flex-direction:column;gap:4px;}
+  .form-group label{font-size:12px;font-weight:600;color:var(--text-light);text-transform:uppercase;letter-spacing:.05em;}
+  .form-group input,.form-group textarea,.form-group select{border:1px solid rgba(14,94,51,0.2);border-radius:8px;padding:10px 12px;font-size:14px;font-family:var(--ff-body);background:var(--crema);color:var(--text-dark);outline:none;transition:border-color .2s;}
+  .form-group input:focus,.form-group textarea:focus{border-color:var(--verde);}
+  .form-group textarea{resize:vertical;min-height:80px;}
+  .form-submit{background:var(--verde);color:white;border:none;border-radius:8px;padding:12px 24px;font-size:14px;font-weight:600;font-family:var(--ff-body);cursor:pointer;width:100%;margin-top:4px;transition:background .2s;}
+  .form-submit:hover{background:#0a4a28;}
+
+  /* FOOTER */
+  footer{background:var(--text-dark);padding:2.5rem 2rem 1.5rem;color:rgba(255,255,255,0.7);}
+  .footer-inner{max-width:900px;margin:0 auto;}
+  .footer-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.1);}
+  .footer-brand{font-size:15px;font-weight:600;color:white;}
+  .footer-brand span{display:block;font-size:12px;font-weight:400;color:rgba(255,255,255,0.5);margin-top:2px;}
+  .footer-redes{display:flex;gap:10px;}
+  .red-btn{width:36px;height:36px;background:rgba(255,255,255,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.7);font-size:13px;font-weight:600;cursor:pointer;transition:background .2s;}
+  .red-btn:hover{background:rgba(255,255,255,0.15);}
+  .footer-bottom{font-size:12px;color:rgba(255,255,255,0.35);text-align:center;}
+
+  /* COMPONENT BADGE — Etapa */
+  .etapa-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(64,143,89,0.12);color:var(--verde-medio);padding:4px 10px;border-radius:20px;font-size:11px;font-weight:600;letter-spacing:.05em;margin-bottom:1rem;}
+  .etapa-dot{width:6px;height:6px;background:var(--verde-medio);border-radius:50%;animation:pulse 2s infinite;}
+  @keyframes pulse{0%,100%{opacity:1;}50%{opacity:.4;}}
+</style>
+
+<div style="font-family:'DM Sans',sans-serif;background:#F5F5EE;min-height:100vh;">
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">
+    <div class="nav-logo-circle">
+      <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+    </div>
+    <div class="nav-brand">Horizontes Igualitarios<span>Social · Educativo · Deportivo</span></div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#">Nosotros</a></li>
+    <li><a href="#">Programas</a></li>
+    <li><a href="#">Impacto</a></li>
+    <li><a href="#">Contacto</a></li>
+  </ul>
+  <a href="#" class="nav-cta">Sumate</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge">
+        <span style="width:6px;height:6px;background:rgba(255,255,255,0.6);border-radius:50%;display:inline-block;"></span>
+        Asociación Civil · Santiago del Estero
+      </div>
+      <h1>Construimos <em>horizontes</em> de igualdad</h1>
+      <p class="hero-desc">Trabajamos por la igualdad de oportunidades a través de programas sociales, educativos y deportivos en nuestra comunidad.</p>
+      <div class="hero-actions">
+        <a href="#" class="btn-primary">Conocé nuestro trabajo</a>
+        <a href="#" class="btn-outline">Ser voluntario</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-stat">
+        <div class="hero-stat-icon">🤝</div>
+        <div class="hero-stat-text"><strong>—</strong><span>Familias acompañadas</span></div>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="hero-stat">
+        <div class="hero-stat-icon">📚</div>
+        <div class="hero-stat-text"><strong>—</strong><span>Años de trayectoria</span></div>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="hero-stat">
+        <div class="hero-stat-icon">⚽</div>
+        <div class="hero-stat-text"><strong>—</strong><span>Voluntarios activos</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NOSOTROS -->
+<section class="nosotros">
+  <div class="section-inner">
+    <div class="etapa-badge"><span class="etapa-dot"></span>Etapa 1</div>
+    <p class="section-label">Quiénes somos</p>
+    <h2 class="section-title">Una organización comprometida con Santiago del Estero</h2>
+    <div class="nosotros-grid">
+      <div class="nosotros-text">
+        <p>La Asociación Civil Horizontes Igualitarios nació del compromiso de un grupo de vecinos con la igualdad de oportunidades en nuestra provincia.</p>
+        <p>A través de nuestras tres áreas de trabajo — social, educativa y deportiva — buscamos acompañar a las comunidades más vulnerables con programas concretos y sostenidos en el tiempo.</p>
+        <p style="font-style:italic;color:var(--text-light);font-size:13px;">✏️ Este texto es un placeholder — reemplazar con la historia real de la organización.</p>
+      </div>
+      <div class="nosotros-cards">
+        <div class="mision-card">
+          <h4>Misión</h4>
+          <p>Completar con la misión institucional de la ONG...</p>
+        </div>
+        <div class="mision-card">
+          <h4>Visión</h4>
+          <p>Completar con la visión a largo plazo de la organización...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALORES -->
+<section class="valores">
+  <div class="section-inner">
+    <p class="section-label">Lo que nos guía</p>
+    <h2 class="section-title">Nuestros valores</h2>
+    <p class="section-desc">Estos principios orientan cada decisión y cada acción que tomamos como organización.</p>
+    <div class="valores-grid">
+      <div class="valor-card">
+        <div class="valor-icon">⚖️</div>
+        <h3>Igualdad</h3>
+        <p>Acceso equitativo al desarrollo social para todas las personas de nuestra comunidad.</p>
+      </div>
+      <div class="valor-card">
+        <div class="valor-icon">🤲</div>
+        <h3>Solidaridad</h3>
+        <p>Acompañamiento y ayuda comunitaria construyendo redes de apoyo mutuo.</p>
+      </div>
+      <div class="valor-card">
+        <div class="valor-icon">📖</div>
+        <h3>Educación</h3>
+        <p>La formación y el crecimiento personal como motor de transformación social.</p>
+      </div>
+      <div class="valor-card">
+        <div class="valor-icon">🌐</div>
+        <h3>Integración</h3>
+        <p>Articulamos las dimensiones social, educativa y deportiva para un desarrollo integral.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMAS -->
+<section class="programas">
+  <div class="section-inner">
+    <p class="section-label">Áreas de trabajo</p>
+    <h2 class="section-title">Nuestros programas</h2>
+    <p class="section-desc">Tres líneas de acción complementarias que trabajan de forma articulada.</p>
+    <div class="programas-grid">
+      <div class="programa-card">
+        <div class="programa-top">
+          <div class="programa-number">01</div>
+          <div class="programa-icon">🤝</div>
+          <h3>Área Social</h3>
+        </div>
+        <div class="programa-body">
+          <p>Descripción del programa social — actividades, beneficiarios, alcance territorial...</p>
+          <span class="programa-tag">✏️ Completar contenido</span>
+        </div>
+      </div>
+      <div class="programa-card">
+        <div class="programa-top light">
+          <div class="programa-number">02</div>
+          <div class="programa-icon">📚</div>
+          <h3>Área Educativa</h3>
+        </div>
+        <div class="programa-body">
+          <p>Descripción del programa educativo — talleres, tutorías, becas, actividades formativas...</p>
+          <span class="programa-tag">✏️ Completar contenido</span>
+        </div>
+      </div>
+      <div class="programa-card">
+        <div class="programa-top lighter">
+          <div class="programa-number">03</div>
+          <div class="programa-icon">⚽</div>
+          <h3>Área Deportiva</h3>
+        </div>
+        <div class="programa-body">
+          <p>Descripción del programa deportivo — disciplinas, torneos, actividades físicas inclusivas...</p>
+          <span class="programa-tag">✏️ Completar contenido</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACTO -->
+<div class="impacto">
+  <div class="impacto-inner">
+    <p class="section-label">Nuestro alcance</p>
+    <h2 class="section-title">El impacto en números</h2>
+    <div class="impacto-grid">
+      <div class="impacto-item">
+        <div class="impacto-number">—</div>
+        <div class="impacto-label">Familias acompañadas</div>
+      </div>
+      <div class="impacto-item">
+        <div class="impacto-number">—</div>
+        <div class="impacto-label">Años de trayectoria</div>
+      </div>
+      <div class="impacto-item">
+        <div class="impacto-number">—</div>
+        <div class="impacto-label">Voluntarios activos</div>
+      </div>
+      <div class="impacto-item">
+        <div class="impacto-number">—</div>
+        <div class="impacto-label">Actividades realizadas</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACTO -->
+<section class="contacto">
+  <div class="section-inner">
+    <p class="section-label">Escribinos</p>
+    <h2 class="section-title">¿Cómo podemos ayudarte?</h2>
+    <p class="section-desc">Completar en contacto.json con email, teléfono y redes sociales.</p>
+    <div class="contacto-grid">
+      <div class="contacto-info">
+        <div class="contacto-item">
+          <div class="contacto-item-icon">📧</div>
+          <div class="contacto-item-text"><strong>Email</strong>contacto@horizontes.org.ar</div>
+        </div>
+        <div class="contacto-item">
+          <div class="contacto-item-icon">📱</div>
+          <div class="contacto-item-text"><strong>WhatsApp</strong>+54 385 000-0000</div>
+        </div>
+        <div class="contacto-item">
+          <div class="contacto-item-icon">📍</div>
+          <div class="contacto-item-text"><strong>Ubicación</strong>Santiago del Estero, Argentina</div>
+        </div>
+        <div class="contacto-item" style="background:var(--verde-claro);border-color:rgba(14,94,51,0.2);">
+          <div class="contacto-item-icon" style="background:white;">🌐</div>
+          <div class="contacto-item-text"><strong>Redes sociales</strong>
+            <span style="display:flex;gap:8px;margin-top:4px;">
+              <span style="background:var(--verde);color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:600;">IG</span>
+              <span style="background:var(--verde);color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:600;">FB</span>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="contacto-form">
+        <div class="form-row">
+          <div class="form-group"><label>Nombre</label><input type="text" placeholder="Tu nombre"></div>
+          <div class="form-group"><label>Email</label><input type="email" placeholder="tu@email.com"></div>
+        </div>
+        <div class="form-group" style="margin-bottom:12px;"><label>Asunto</label>
+          <select><option>Información general</option><option>Ser voluntario</option><option>Donaciones</option><option>Programas</option></select>
+        </div>
+        <div class="form-group" style="margin-bottom:12px;"><label>Mensaje</label><textarea placeholder="Escribí tu mensaje..."></textarea></div>
+        <button class="form-submit">Enviar mensaje</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">Horizontes Igualitarios<span>Asociación Civil · Social, Educativo y Deportivo</span></div>
+      </div>
+      <div class="footer-redes">
+        <div class="red-btn">IG</div>
+        <div class="red-btn">FB</div>
+        <div class="red-btn">YT</div>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2025 Asociación Civil Horizontes Igualitarios · Santiago del Estero, Argentina</div>
+  </div>
+</footer>
+
+</div>

@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --verde-oscuro: #0E5E33;
+  --verde-medio: #408F59;
+  --verde-claro: #e8f5ee;
+  --crema: #F5F5EE;
+  --text-dark: #1a2e1f;
+  --text-mid: #4a6652;
+  --text-light: #7a9985;
+}
+
+body {
+  @apply font-sans bg-crema text-text-dark antialiased;
+}
